@@ -62,7 +62,13 @@ def git_blob(path: str) -> bytes:
     return subprocess.check_output(["git", "show", f"HEAD:{path}"], cwd=ROOT)
 
 
-def save_webp(frames: list[Image.Image], dest: Path, duration_ms: int, quality: int) -> None:
+def save_webp(
+    frames: list[Image.Image],
+    dest: Path,
+    duration_ms: int,
+    quality: int,
+    lossless: bool = False,
+) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.parent / f".{dest.stem}-frames"
     if tmp.exists():
@@ -74,10 +80,11 @@ def save_webp(frames: list[Image.Image], dest: Path, duration_ms: int, quality: 
         path = tmp / f"{i:03d}.png"
         frame.convert("RGB").save(path)
         paths.append(str(path))
+    encode = ["-lossless"] if lossless else ["-lossy", "-q", str(quality), "-mixed"]
     subprocess.run(
         [
             "img2webp", "-loop", "0", "-d", str(duration_ms),
-            "-lossy", "-q", str(quality), "-m", "6", "-mixed",
+            *encode, "-m", "6",
             *paths, "-o", str(dest),
         ],
         check=True,
@@ -248,7 +255,7 @@ def build_waves() -> None:
     for kind in range(5):
         for theme in ("dark", "light"):
             dest = WAVES / f"wave-{kind + 1}-{theme}.webp"
-            save_webp(render_wave(kind, theme, rgb, mask), dest, duration_ms=WAVE_MS, quality=WAVE_QUALITY)
+            save_webp(render_wave(kind, theme, rgb, mask), dest, duration_ms=WAVE_MS, quality=WAVE_QUALITY, lossless=theme == "light")
             print(dest.name, dest.stat().st_size)
     build_small_waves(rgb, mask)
     build_divider(rgb, mask)
@@ -316,7 +323,7 @@ def build_small_waves(rgb: np.ndarray | None = None, mask: np.ndarray | None = N
                     canvas.paste(frame, (0, 0))
                     padded.append(canvas)
                 frames = padded
-            save_webp(frames, dest, duration_ms=WAVE_MS, quality=WAVE_QUALITY)
+            save_webp(frames, dest, duration_ms=WAVE_MS, quality=WAVE_QUALITY, lossless=theme == "light")
             print(dest.name, dest.stat().st_size, frames[0].size)
 
 
@@ -329,7 +336,7 @@ def build_divider(rgb: np.ndarray | None = None, mask: np.ndarray | None = None)
     for theme in ("dark", "light"):
         dest = WAVES / f"wave-v2-{theme}.webp"
         frames = render_divider(theme, rgb, mask)
-        save_webp(frames, dest, duration_ms=WAVE_MS, quality=DIVIDER_QUALITY)
+        save_webp(frames, dest, duration_ms=WAVE_MS, quality=DIVIDER_QUALITY, lossless=theme == "light")
         print(dest.name, dest.stat().st_size, frames[0].size)
 
 
@@ -354,12 +361,12 @@ def light_glyph_color(pixel: np.ndarray | tuple[int, ...]) -> tuple[int, int, in
     """Keep the source hue, then darken it so the glyph reads on the light canvas."""
     arr = np.array(pixel, dtype=np.float32)
     gray = float(arr.mean())
-    out = gray + (arr - gray) * 1.9
+    out = gray + (arr - gray) * 2.6
     out = np.clip(out, 0, 255)
     lum = float(out.mean())
-    if lum > 68:
-        out *= 68 / lum
-    out = np.clip(out, 0, 96)
+    if lum > 62:
+        out *= 62 / lum
+    out = np.clip(out, 0, 110)
     return tuple(int(c) for c in out)
 
 
@@ -370,11 +377,11 @@ def recolor_light(frame: Image.Image) -> Image.Image:
     light_bg = np.array(LIGHT_BG, dtype=np.float32)
     is_bg = (lum[..., 0] < 36) | (np.abs(arr - dark_bg).sum(axis=2) < 36)
     gray = arr.mean(axis=2, keepdims=True)
-    out = gray + (arr - gray) * 1.9
+    out = gray + (arr - gray) * 2.6
     out = np.clip(out, 0, 255)
     glyph_lum = out.mean(axis=2, keepdims=True)
-    out *= np.minimum(1.0, 68 / np.maximum(glyph_lum, 1))
-    out = np.clip(out, 0, 96)
+    out *= np.minimum(1.0, 62 / np.maximum(glyph_lum, 1))
+    out = np.clip(out, 0, 110)
     out[is_bg] = light_bg
     return Image.fromarray(out.astype(np.uint8))
 
@@ -394,7 +401,7 @@ def export_heroes(src: Path) -> None:
             break
     duration = max(1, int(round(1000 / portrait.FPS * step)))
     save_webp(dark_frames, ASSETS / "hero.webp", duration_ms=duration, quality=HERO_Q_DARK)
-    save_webp(light_frames, ASSETS / "hero-light.webp", duration_ms=duration, quality=HERO_Q_LIGHT)
+    save_webp(light_frames, ASSETS / "hero-light.webp", duration_ms=duration, quality=HERO_Q_LIGHT, lossless=True)
     print("hero", (ASSETS / "hero.webp").stat().st_size, "frames", len(dark_frames), "ms", duration)
     print("hero-light", (ASSETS / "hero-light.webp").stat().st_size, "frames", len(light_frames))
 
@@ -631,6 +638,7 @@ def main() -> None:
         ASSETS / "hero-light.webp",
         duration_ms=duration,
         quality=HERO_Q_LIGHT,
+        lossless=True,
     )
     print("hero-light", (ASSETS / "hero-light.webp").stat().st_size, "frames", len(frames))
     build_cards()

@@ -40,7 +40,7 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 - Générateur hero : `scripts/ascii_portrait.py`
 - Générateur thème : `scripts/build_profile_theme.py`
 - Hero dark : `assets/hero.webp` (640×640, 12 frames)
-- Hero light : `assets/hero-light.webp` (640×640, 12 frames, glyphes colorés et assombris)
+- Hero light : `assets/hero-light.webp` (640×640, 12 frames, glyphes colorés, WebP sans perte pour garder la teinte)
 - Badge : `assets/badges/claude-foundations.webp` (108×108, affiché 36)
 
 ## Carte
