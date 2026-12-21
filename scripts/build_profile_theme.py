@@ -307,6 +307,14 @@ def build_small_waves(rgb: np.ndarray | None = None, mask: np.ndarray | None = N
         for theme in ("dark", "light"):
             dest = WAVES / f"{stem}-{theme}.webp"
             frames = render_section_wave(theme, rgb, mask, width, box, phase0, flip)
+            if stem == "wave-sm-2":
+                bg = DARK_BG if theme == "dark" else LIGHT_BG
+                padded = []
+                for frame in frames:
+                    canvas = Image.new("RGB", (frame.width, frame.height + 16), bg)
+                    canvas.paste(frame, (0, 0))
+                    padded.append(canvas)
+                frames = padded
             save_webp(frames, dest, duration_ms=WAVE_MS, quality=WAVE_QUALITY)
             print(dest.name, dest.stat().st_size, frames[0].size)
 
