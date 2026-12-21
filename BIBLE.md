@@ -17,8 +17,10 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 - **Mobile** : GitHub applique `max-width: 100%` aux tableaux et aux images, donc les blocs se réduisent ensemble.
 - **Desktop 2 colonnes** : à partir de 1200 px, `360 + cloison + 340` tient dans le README. La cloison verticale commence à 1200 px.
 - **Bordures** : uniquement celles des tableaux GitHub. Les deux blocs ont la même largeur quand ils s’empilent.
-- **Vague de section** : hauteur 40 px (`SMALL_ROWS = 4`). Mobile 400 px de large, desktop footer 720 px.
-- **Cloison** : verticale seulement à partir de 1280 px. En dessous, vague horizontale `wave-sm-2`.
+- **Vague de section** : hauteur 40 px (`SMALL_ROWS = 4`). `wave-sm-2` a 16 px de fond en bas pour équilibrer la marge GitHub.
+- **Cloison** : verticale à partir de 1200 px, 12 colonnes ASCII. En dessous, vague horizontale `wave-sm-2`. Pas de vague après Projects.
+- **Terminal** : l’image zsh mène à `https://www.skills.sh/nbonelli/do-the-git-thing`.
+- **Bordures de tableau** : GitHub les impose en CSS. `border="0"` est retiré.
 
 ## Vocabulaire accepté
 
