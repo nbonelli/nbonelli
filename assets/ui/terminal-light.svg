@@ -5,9 +5,17 @@
   <circle cx="64" cy="22" r="6" fill="#27c93f"/>
   <text x="360" y="27" text-anchor="middle" fill="#656d76" font-family="Menlo, Consolas, monospace" font-size="12">zsh</text>
   <text x="24" y="68" fill="#656d76" font-family="Menlo, Consolas, monospace" font-size="16">$</text>
-  <text x="44" y="68" fill="#1f2328" font-family="Menlo, Consolas, monospace" font-size="16">npx skills add nbonelli/do-the-git-thing</text>
-  <rect x="468" y="52" width="9" height="20" fill="#0969da">
+  <defs>
+    <clipPath id="cmd">
+      <rect x="44" y="48" width="0" height="28">
+        <animate attributeName="width" values="0.00;9.64;19.28;28.92;38.56;48.20;57.84;67.48;77.12;86.77;96.41;106.05;115.69;125.33;134.97;144.61;154.25;163.89;173.53;183.17;192.81;202.45;212.09;221.73;231.38;241.02;250.66;260.30;269.94;279.58;289.22;298.86;308.50;318.14;327.78;337.42;347.06;356.70;366.34;375.98;385.62;385.62" keyTimes="0.0000;0.0135;0.0269;0.0404;0.0538;0.0673;0.0808;0.0942;0.1077;0.1212;0.1346;0.1481;0.1615;0.1750;0.1885;0.2019;0.2154;0.2288;0.2423;0.2558;0.2692;0.2827;0.2962;0.3096;0.3231;0.3365;0.3500;0.3635;0.3769;0.3904;0.4038;0.4173;0.4308;0.4442;0.4577;0.4712;0.4846;0.4981;0.5115;0.5250;0.5385;1.0000" calcMode="discrete" dur="5.20s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="44" y="68" fill="#1f2328" font-family="Menlo, Consolas, monospace" font-size="16" clip-path="url(#cmd)">npx skills add nbonelli/do-the-git-thing</text>
+  <rect x="44" y="52" width="9" height="20" fill="#0969da">
     <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="44;53.64;63.28;72.92;82.56;92.20;101.84;111.48;121.12;130.77;140.41;150.05;159.69;169.33;178.97;188.61;198.25;207.89;217.53;227.17;236.81;246.45;256.09;265.73;275.38;285.02;294.66;304.30;313.94;323.58;333.22;342.86;352.50;362.14;371.78;381.42;391.06;400.70;410.34;419.98;429.62;429.62" keyTimes="0.0000;0.0135;0.0269;0.0404;0.0538;0.0673;0.0808;0.0942;0.1077;0.1212;0.1346;0.1481;0.1615;0.1750;0.1885;0.2019;0.2154;0.2288;0.2423;0.2558;0.2692;0.2827;0.2962;0.3096;0.3231;0.3365;0.3500;0.3635;0.3769;0.3904;0.4038;0.4173;0.4308;0.4442;0.4577;0.4712;0.4846;0.4981;0.5115;0.5250;0.5385;1.0000" calcMode="discrete" dur="5.20s" repeatCount="indefinite"/>
   </rect>
   <text x="24" y="102" fill="#1a7f37" font-family="Menlo, Consolas, monospace" font-size="14">listed on skills.sh</text>
 </svg>

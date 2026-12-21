@@ -34,9 +34,9 @@
       </p>
       <p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-1-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-1-light.webp" />
-          <img src="./assets/waves/wave-sm-1-dark.webp" alt="" width="400" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-left-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-light.webp" />
+          <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="400" />
         </picture>
       </p>
       <h2>Missions</h2>
@@ -98,14 +98,6 @@
 
 <p><img src="./assets/ui/stack.svg" alt="TypeScript, React, Node.js, NestJS, Next.js" width="310" /></p>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
-    <img src="./assets/waves/wave-sm-2-dark.webp" alt="" width="310" />
-  </picture>
-</p>
-
 I build software with agents. The skill I keep installing is [do-the-git-thing](https://github.com/nbonelli/do-the-git-thing).
 
 <p>
@@ -117,14 +109,6 @@ I build software with agents. The skill I keep installing is [do-the-git-thing](
 </p>
 
 Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-light.webp" />
-    <img src="./assets/waves/wave-sm-3-dark.webp" alt="" width="310" />
-  </picture>
-</p>
 
 <p>
   <picture>
@@ -156,13 +140,6 @@ Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
   </a>
 </p>
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
-    <img src="./assets/waves/wave-sm-2-dark.webp" alt="" width="720" />
-  </picture>
-</p>
-<p>
   <a href="https://github.com/nbonelli/ou-va-mon-argent">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/ou-va-mon-argent.png" />
@@ -170,13 +147,6 @@ Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
       <img src="./assets/projects/ou-va-mon-argent.png" alt="Où va mon argent" width="720" />
     </picture>
   </a>
-</p>
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-light.webp" />
-    <img src="./assets/waves/wave-sm-3-dark.webp" alt="" width="720" />
-  </picture>
 </p>
 <p>
   <a href="https://github.com/nbonelli/youtube-reel-to-obsidian">
@@ -189,23 +159,9 @@ Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
 </p>
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-1-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-1-light.webp" />
-    <img src="./assets/waves/wave-sm-1-dark.webp" alt="" width="720" />
-  </picture>
-</p>
-<p>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/geoprice.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/geoprice.png" />
     <img src="./assets/projects/geoprice.png" alt="GeoPrice" width="720" />
-  </picture>
-</p>
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
-    <img src="./assets/waves/wave-sm-2-dark.webp" alt="" width="720" />
   </picture>
 </p>
 <p>
@@ -217,23 +173,9 @@ Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
 </p>
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-light.webp" />
-    <img src="./assets/waves/wave-sm-3-dark.webp" alt="" width="720" />
-  </picture>
-</p>
-<p>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/pont.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/pont.png" />
     <img src="./assets/projects/pont.png" alt="Pont" width="720" />
-  </picture>
-</p>
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-1-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-1-light.webp" />
-    <img src="./assets/waves/wave-sm-1-dark.webp" alt="" width="720" />
   </picture>
 </p>
 <p>
@@ -245,13 +187,6 @@ Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
 </p>
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
-    <img src="./assets/waves/wave-sm-2-dark.webp" alt="" width="720" />
-  </picture>
-</p>
-<p>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/studio-video.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/studio-video.png" />
     <img src="./assets/projects/studio-video.png" alt="Studio vidéo" width="720" />
@@ -259,23 +194,9 @@ Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
 </p>
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-light.webp" />
-    <img src="./assets/waves/wave-sm-3-dark.webp" alt="" width="720" />
-  </picture>
-</p>
-<p>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/gylt-harvest.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/gylt-harvest.png" />
     <img src="./assets/projects/gylt-harvest.png" alt="GYLT disk harvest" width="720" />
-  </picture>
-</p>
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-1-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-1-light.webp" />
-    <img src="./assets/waves/wave-sm-1-dark.webp" alt="" width="720" />
   </picture>
 </p>
 <p>
@@ -288,8 +209,8 @@ Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
-    <img src="./assets/waves/wave-sm-2-dark.webp" alt="" width="720" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-light.webp" />
+    <img src="./assets/waves/wave-sm-3-dark.webp" alt="" width="720" />
   </picture>
 </p>
