@@ -39,10 +39,10 @@ HERO_SIZE = 560
 HERO_Q_DARK = 34
 HERO_Q_LIGHT = 32
 SMALL_ROWS = 6
-DIVIDER_COLS = 12
+DIVIDER_COLS = 8
 DIVIDER_ROWS = 160
-CARD_W = 280
-CARD_H = 84
+CARD_W = 188
+CARD_H = 76
 # Each section separator samples a different strip of the PP top water.
 SECTION_WAVES = (
     ("wave-sm-left", 400, (0, 0, 700, 62), 0.00, False),
@@ -387,22 +387,22 @@ def card(path: Path, title: str, body: str, theme: str, thumb: Image.Image | Non
     im = Image.new("RGB", (w, h), bg)
     draw = ImageDraw.Draw(im)
     draw.rounded_rectangle((0, 0, w - 1, h - 1), radius=10, outline=border, width=2)
-    font_title = ImageFont.truetype(FONT_BOLD, 15)
-    font_body = ImageFont.truetype(FONT_REG, 12)
-    text_x = 16
+    font_title = ImageFont.truetype(FONT_BOLD, 13)
+    font_body = ImageFont.truetype(FONT_REG, 11)
+    text_x = 14
     if thumb is not None:
         t = thumb.convert("RGB")
-        t.thumbnail((56, 56), Image.Resampling.LANCZOS)
-        im.paste(t, (10, (h - t.height) // 2))
-        text_x = 74
+        t.thumbnail((44, 44), Image.Resampling.LANCZOS)
+        im.paste(t, (8, (h - t.height) // 2))
+        text_x = 58
     else:
-        draw.rectangle((0, 0, 5, h), fill=accent)
-        text_x = 16
-    draw.text((text_x, 18), title, font=font_title, fill=title_c)
-    yy = 42
-    for line in wrap(draw, body, font_body, w - text_x - 12):
+        draw.rectangle((0, 0, 4, h), fill=accent)
+        text_x = 14
+    draw.text((text_x, 16), title, font=font_title, fill=title_c)
+    yy = 36
+    for line in wrap(draw, body, font_body, w - text_x - 10):
         draw.text((text_x, yy), line, font=font_body, fill=body_c)
-        yy += 15
+        yy += 14
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path)
 

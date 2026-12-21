@@ -22,8 +22,8 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 - **Cloison** : `assets/waves/wave-v-{dark,light}.webp`, bande verticale entre les deux colonnes desktop. Sous 720 px de viewport, la même balise charge une petite vague horizontale.
 - **Vague de section** : `assets/waves/wave-sm-3-{dark,light}.webp` en 720×60 en fin de page, et `wave-sm-left-{dark,light}.webp` en 400×60 entre identité et Missions. Chaque bande est un recadrage distinct du haut de la PP, eau seulement. Pas entre projets ni entre missions.
 - **Logo dual** : `assets/logos/light/` et `assets/logos/dark/`, fond transparent.
-- **Colonne gauche** : tableau `align="left"` avec la PP, le rôle, l’identité et les missions. GitHub ne permet pas de media query de layout.
-- **Colonne droite** : tableau `align="left"` avec stack, terminal, langues et projets, largeur 292 pour rester à côté du flottant.
+- **Colonne gauche** : tableau `align="left"` avec la PP, le rôle, l’identité et les missions. Largeur 248 pour tenir dans le README GitHub dès 1024 px de viewport. GitHub ne permet pas de media query de layout.
+- **Colonne droite** : tableau `align="left"` avec stack, terminal, langues et projets, largeur 188 pour rester à côté du flottant.
 - **Missions** : une ligne par client, logo + nom + période, pour tenir dans la colonne GitHub mobile.
 - **Frappe** : `typing.webp` et `terminal.webp` (plus les versions light) écrivent caractère par caractère. GitHub sert les SVG en `<img>`, donc le masque SMIL ne tient pas. Le curseur suit le texte déjà écrit. Une seule phrase est visible à la fois.
 
@@ -52,5 +52,5 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 | Motif de vague | `SECTION_WAVES` dans `scripts/build_profile_theme.py` |
 | Cloison verticale | `DIVIDER_COLS`, `DIVIDER_ROWS`, `divider_source()` |
 | Hauteur des vagues de section | `SMALL_ROWS` (`6`, soit 60 px) |
-| Largeur des cartes projet | `CARD_W`, `CARD_H` dans `scripts/build_profile_theme.py` (`280×84`) |
-| Largeur colonne droite | `width="292"` dans `README.md` |
+| Largeur des cartes projet | `CARD_W`, `CARD_H` dans `scripts/build_profile_theme.py` (`188×76`) |
+| Largeur colonne droite | `width="188"` dans `README.md` |
