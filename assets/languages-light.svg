@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+<title id="title">nbonelli languages excluding forks</title>
+<desc id="desc">Linguist bytes excluding forks, total 6623705.</desc>
+<rect width="720" height="300" rx="12" fill="#f6f8fa"/>
+<text x="28" y="36" fill="#0969da" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="600">Languages · excluding forks</text>
+<text x="692" y="36" fill="#656d76" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" text-anchor="end">6 623 705 bytes</text>
+<text x="28" y="78" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">HTML</text>
+<rect x="200" y="64" width="460" height="16" rx="4" fill="#eaeef2"/>
+<rect x="200" y="64" width="358" height="16" rx="4" fill="#0969da"/>
+<text x="692" y="77" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" text-anchor="end">77.72%</text>
+<text x="28" y="114" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">TypeScript</text>
+<rect x="200" y="100" width="460" height="16" rx="4" fill="#eaeef2"/>
+<rect x="200" y="100" width="48" height="16" rx="4" fill="#0969da"/>
+<text x="692" y="113" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" text-anchor="end">10.35%</text>
+<text x="28" y="150" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">Python</text>
+<rect x="200" y="136" width="460" height="16" rx="4" fill="#eaeef2"/>
+<rect x="200" y="136" width="41" height="16" rx="4" fill="#0969da"/>
+<text x="692" y="149" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" text-anchor="end">8.87%</text>
+<text x="28" y="186" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">CSS</text>
+<rect x="200" y="172" width="460" height="16" rx="4" fill="#eaeef2"/>
+<rect x="200" y="172" width="8" height="16" rx="4" fill="#0969da"/>
+<text x="692" y="185" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" text-anchor="end">1.67%</text>
+<text x="28" y="222" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">JavaScript</text>
+<rect x="200" y="208" width="460" height="16" rx="4" fill="#eaeef2"/>
+<rect x="200" y="208" width="6" height="16" rx="4" fill="#0969da"/>
+<text x="692" y="221" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" text-anchor="end">1.38%</text>
+<text x="28" y="258" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">Shell</text>
+<rect x="200" y="244" width="460" height="16" rx="4" fill="#eaeef2"/>
+<rect x="200" y="244" width="2" height="16" rx="4" fill="#0969da"/>
+<text x="692" y="257" fill="#1f2328" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" text-anchor="end">0.02%</text>
+<text x="28" y="284" fill="#656d76" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Source: GET /repos/nbonelli/{repo}/languages · forks Lichii, World-Of-Swords-0.3 excluded</text>
+</svg>
