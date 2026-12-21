@@ -83,7 +83,7 @@
   <source media="(max-width: 1197px) and (prefers-color-scheme:dark)" srcset="./assets/ui/wave.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ui/wave-v.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/ui/wave-v-light.svg" />
-  <img src="./assets/ui/wave-v.svg" alt="" align="left" width="48" />
+  <img src="./assets/ui/wave-v.svg" alt="" align="left" />
 </picture>
 
 <table align="left" width="340" border="0" cellspacing="0" cellpadding="0">
