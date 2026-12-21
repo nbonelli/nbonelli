@@ -116,7 +116,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-left-dark.webp" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-light.webp" />
-          <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="328" />
+          <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="312" />
         </picture>
       </p>
       <h2>Projects</h2>
