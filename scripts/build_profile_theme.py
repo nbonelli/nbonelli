@@ -177,10 +177,11 @@ def render_ascii_band(
                 elif lum < 88:
                     color = tuple(min(255, int(c * 1.16) + 10) for c in color)
             else:
-                color = (8, 22, 42)
+                color = (0, 10, 24)
             draw.text((x * cell_w, y * cell_h), char, font=font, fill=color)
             if theme == "light":
                 draw.text((x * cell_w + 1, y * cell_h), char, font=font, fill=color)
+                draw.text((x * cell_w, y * cell_h + 1), char, font=font, fill=color)
     if canvas.width == width:
         return canvas
     padded = Image.new("RGB", (width, canvas.height), bg)
@@ -354,13 +355,12 @@ def recolor_light(frame: Image.Image) -> Image.Image:
     lum = arr.mean(axis=2, keepdims=True)
     dark_bg = np.array(DARK_BG, dtype=np.float32)
     light_bg = np.array(LIGHT_BG, dtype=np.float32)
-    is_bg = lum[..., 0] < 28
-    # Dark glyphs on the light canvas. The previous 0.48 factor left the face washed out.
-    out = np.where(lum < 235, np.clip(arr * 0.22, 0, 255), arr)
+    is_bg = (lum[..., 0] < 36) | (np.abs(arr - dark_bg).sum(axis=2) < 36)
+    # Invert the dark portrait: bright glyphs become dark ink on the light canvas.
+    ink = np.clip(18 + (255 - lum) * 0.08, 0, 48)
+    out = np.repeat(ink, 3, axis=2)
+    out[..., 2] = np.clip(out[..., 2] + 10, 0, 70)
     out[is_bg] = light_bg
-    # Keep water readable on the light canvas.
-    near_bg = np.abs(arr - dark_bg).sum(axis=2) < 36
-    out[near_bg] = light_bg
     return Image.fromarray(out.astype(np.uint8))
 
 
