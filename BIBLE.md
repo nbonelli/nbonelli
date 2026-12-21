@@ -13,8 +13,9 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 
 ## Design system
 
-- **Largeur unique empilée** : les deux tableaux font `356`. Sous ~390 px, GitHub les plafonne à 100 %. Les images de contenu sont en `width="100%"`.
-- **Desktop 2 colonnes** : à partir de 1280 px, `356 + cloison + 356` tient dans le README.
+- **Largeurs en pixels** : tableaux `360` et `340`, images en pixels. Sur GitHub, `width="100%"` dans un tableau élargit le tableau à tout le README et casse les 2 colonnes.
+- **Mobile** : GitHub applique `max-width: 100%` aux tableaux et aux images, donc les blocs se réduisent ensemble.
+- **Desktop 2 colonnes** : à partir de 1280 px, `360 + cloison + 340` tient dans le README.
 - **Bordures** : uniquement celles des tableaux GitHub. Les deux blocs ont la même largeur quand ils s’empilent.
 - **Vague de section** : hauteur 40 px (`SMALL_ROWS = 4`). Mobile 400 px de large, desktop footer 720 px.
 - **Cloison** : verticale seulement à partir de 1280 px. En dessous, vague horizontale `wave-sm-2`.
@@ -55,5 +56,5 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 | Motif de vague | `SECTION_WAVES` dans `scripts/build_profile_theme.py` |
 | Cloison verticale | `DIVIDER_COLS`, `DIVIDER_ROWS`, `divider_source()` |
 | Hauteur des vagues de section | `SMALL_ROWS` (`4`, soit 40 px) |
-| Largeur des cartes projet | `CARD_W`, `CARD_H` (`640×112`, affichées 100 %) |
-| Largeur des colonnes | `width="356"` dans `README.md` |
+| Largeur des cartes projet | `CARD_W`, `CARD_H` (`640×112`, affichées 312 px) |
+| Largeur des colonnes | `width="360"` et `width="340"` dans `README.md` |
