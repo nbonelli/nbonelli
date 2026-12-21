@@ -1,5 +1,3 @@
-# Nathan Bonelli
-
 <table align="left" width="400">
   <tr>
     <td valign="top">
