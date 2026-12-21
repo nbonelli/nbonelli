@@ -83,12 +83,11 @@
 </table>
 
 <picture>
-  <source media="(max-width: 1197px)" srcset="./assets/waves/wave-sm-2-dark.webp#gh-dark-mode-only" />
-  <img src="./assets/waves/wave-v2-dark.webp#gh-dark-mode-only" alt="" align="left" />
-</picture>
-<picture>
-  <source media="(max-width: 1197px)" srcset="./assets/waves/wave-sm-2-4-light.webp#gh-light-mode-only" />
-  <img src="./assets/waves/wave-v5-light.webp#gh-light-mode-only" alt="" align="left" />
+  <source media="(max-width: 1197px) and (prefers-color-scheme:light)" srcset="./assets/waves/wave-sm-2-4-light.webp" />
+  <source media="(max-width: 1197px) and (prefers-color-scheme:dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-v2-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v5-light.webp" />
+  <img src="./assets/waves/wave-v5-light.webp" alt="" align="left" />
 </picture>
 
 <table align="left" width="340" border="0" cellspacing="0" cellpadding="0">

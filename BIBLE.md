@@ -19,7 +19,7 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 - **Bordures** : uniquement celles des tableaux GitHub. Les deux blocs ont la même largeur quand ils s’empilent.
 - **Vague de section** : hauteur 40 px (`SMALL_ROWS = 4`). `wave-sm-2` a 16 px de fond en bas pour équilibrer la marge GitHub.
 - **Cloison** : verticale à partir de 1198 px, 8 colonnes ASCII, hauteur calée sur la colonne droite. GitHub ajoute 20 px de padding à droite. `356 + 68 + 340` doit rester ≤ la largeur du README. En dessous, vague horizontale `wave-sm-2`. Pas de vague après Projects.
-- **Cloison et thème GitHub** : une `<picture>` par thème, images `#gh-dark-mode-only` et `#gh-light-mode-only`. Un `max-width` sans thème charge la vague sombre en mode clair. Un `media` composé avec `prefers-color-scheme` est réécrit par GitHub, qui retire alors `max-width`.
+- **Cloison et thème GitHub** : GitHub ne réécrit que `prefers-color-scheme: light` et `prefers-color-scheme: dark` avec l’espace. Les sources étroites s’écrivent sans espace, sinon GitHub retire `max-width`. Un `max-width` sans thème charge la vague sombre en mode clair. Les fragments `#gh-*-mode-only` ne masquent pas une image placée dans `<picture>`.
 - **Terminal** : l’image zsh mène à `https://www.skills.sh/nbonelli/do-the-git-thing`.
 - **Bordures de tableau** : GitHub les impose en CSS. `border="0"` est retiré.
 
