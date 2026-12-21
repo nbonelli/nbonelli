@@ -15,10 +15,10 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 
 - **Largeurs en pixels** : tableaux `360` et `340`, images en pixels. Sur GitHub, `width="100%"` dans un tableau élargit le tableau à tout le README et casse les 2 colonnes.
 - **Mobile** : GitHub applique `max-width: 100%` aux tableaux et aux images, donc les blocs se réduisent ensemble. Les images à largeur fixe n’ont pas de `height`, sinon GitHub garde la hauteur et étire le dessin.
-- **Desktop 2 colonnes** : à partir de 1200 px, `360 + cloison + 340` tient dans le README. La cloison verticale commence à 1200 px.
+- **Desktop 2 colonnes** : à partir de 1198 px, `356 + 68 + 340` tient dans le README. La cloison verticale commence à 1198 px.
 - **Bordures** : uniquement celles des tableaux GitHub. Les deux blocs ont la même largeur quand ils s’empilent.
 - **Vague de section** : hauteur 40 px (`SMALL_ROWS = 4`). `wave-sm-2` a 16 px de fond en bas pour équilibrer la marge GitHub.
-- **Cloison** : verticale à partir de 1200 px, 8 colonnes ASCII, hauteur calée sur la colonne droite. GitHub ajoute 20 px de padding à droite. `356 + 68 + 340` doit rester ≤ 766 px. En dessous, vague horizontale `wave-sm-2`. Pas de vague après Projects.
+- **Cloison** : verticale à partir de 1198 px, 8 colonnes ASCII, hauteur calée sur la colonne droite. GitHub ajoute 20 px de padding à droite. `356 + 68 + 340` doit rester ≤ la largeur du README. En dessous, vague horizontale `wave-sm-2`. Pas de vague après Projects.
 - **Terminal** : l’image zsh mène à `https://www.skills.sh/nbonelli/do-the-git-thing`.
 - **Bordures de tableau** : GitHub les impose en CSS. `border="0"` est retiré.
 

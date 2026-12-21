@@ -83,8 +83,8 @@
 </table>
 
 <picture>
-  <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-  <source media="(max-width: 1199px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
+  <source media="(max-width: 1197px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
+  <source media="(max-width: 1197px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-v2-dark.webp" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v2-light.webp" />
   <img src="./assets/waves/wave-v2-dark.webp" alt="" align="left" />
@@ -110,6 +110,13 @@
           <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
           <img src="./assets/languages.svg" alt="Languages excluding forks" width="312" />
+        </picture>
+      </p>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-left-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-light.webp" />
+          <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="328" />
         </picture>
       </p>
       <h2>Projects</h2>
