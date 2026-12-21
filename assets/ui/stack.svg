@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="44" viewBox="0 0 840 44" role="img" aria-label="TypeScript, React, Node.js, NestJS, Next.js">
+  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700">
+    <rect x="0" y="6" width="118" height="32" rx="6" fill="#3178c6"/>
+    <text x="59" y="27" text-anchor="middle" fill="#ffffff">TypeScript</text>
+    <rect x="128" y="6" width="88" height="32" rx="6" fill="#20232a"/>
+    <text x="172" y="27" text-anchor="middle" fill="#61dafb">React</text>
+    <rect x="226" y="6" width="96" height="32" rx="6" fill="#3c873a"/>
+    <text x="274" y="27" text-anchor="middle" fill="#ffffff">Node.js</text>
+    <rect x="332" y="6" width="96" height="32" rx="6" fill="#e0234e"/>
+    <text x="380" y="27" text-anchor="middle" fill="#ffffff">NestJS</text>
+    <rect x="438" y="6" width="96" height="32" rx="6" fill="#111111"/>
+    <text x="486" y="27" text-anchor="middle" fill="#ffffff">Next.js</text>
+  </g>
+</svg>
