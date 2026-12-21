@@ -177,7 +177,7 @@ def render_ascii_band(
                 elif lum < 88:
                     color = tuple(min(255, int(c * 1.16) + 10) for c in color)
             else:
-                color = (14, 40, 74)
+                color = (8, 22, 42)
             draw.text((x * cell_w, y * cell_h), char, font=font, fill=color)
             if theme == "light":
                 draw.text((x * cell_w + 1, y * cell_h), char, font=font, fill=color)
@@ -355,7 +355,8 @@ def recolor_light(frame: Image.Image) -> Image.Image:
     dark_bg = np.array(DARK_BG, dtype=np.float32)
     light_bg = np.array(LIGHT_BG, dtype=np.float32)
     is_bg = lum[..., 0] < 28
-    out = np.where(lum < 235, np.clip(arr * 0.48, 0, 255), arr)
+    # Dark glyphs on the light canvas. The previous 0.48 factor left the face washed out.
+    out = np.where(lum < 235, np.clip(arr * 0.22, 0, 255), arr)
     out[is_bg] = light_bg
     # Keep water readable on the light canvas.
     near_bg = np.abs(arr - dark_bg).sum(axis=2) < 36

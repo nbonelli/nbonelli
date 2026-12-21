@@ -4,7 +4,7 @@
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-2.webp" />
           <img src="./assets/hero.webp" alt="Portrait ASCII animé" width="328" />
         </picture>
       </p>
@@ -33,7 +33,7 @@
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-left-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-light.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-2-light.webp" />
           <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="328" />
         </picture>
       </p>
@@ -83,10 +83,7 @@
 </table>
 
 <picture>
-  <source media="(max-width: 1197px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-  <source media="(max-width: 1197px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-v2-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v2-light.webp" />
+  <source media="(max-width: 1197px)" srcset="./assets/waves/wave-sm-2-dark.webp" />
   <img src="./assets/waves/wave-v2-dark.webp" alt="" align="left" />
 </picture>
 
@@ -115,7 +112,7 @@
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-left-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-light.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-2-light.webp" />
           <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="312" />
         </picture>
       </p>
