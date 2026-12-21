@@ -83,8 +83,11 @@
 </table>
 
 <picture>
-  <source media="(max-width: 1197px)" srcset="./assets/waves/wave-sm-2b-light.webp" />
-  <img src="./assets/waves/wave-v3-light.webp" alt="" align="left" />
+  <source media="(max-width: 1197px) and (prefers-color-scheme:dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
+  <source media="(max-width: 1197px) and (prefers-color-scheme:light)" srcset="./assets/waves/wave-sm-2b-light.webp" />
+  <source media="(prefers-color-scheme:dark)" srcset="./assets/waves/wave-v2-dark.webp" />
+  <source media="(prefers-color-scheme:light)" srcset="./assets/waves/wave-v3-light.webp" />
+  <img src="./assets/waves/wave-v2-dark.webp" alt="" align="left" />
 </picture>
 
 <table align="left" width="340" border="0" cellspacing="0" cellpadding="0">
