@@ -19,7 +19,7 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 - **Bordures** : uniquement celles des tableaux GitHub. Les deux blocs ont la même largeur quand ils s’empilent.
 - **Vague de section** : hauteur 40 px (`SMALL_ROWS = 4`). `wave-sm-2` a 16 px de fond en bas pour équilibrer la marge GitHub.
 - **Cloison** : verticale à partir de 1198 px, 8 colonnes ASCII, hauteur calée sur la colonne droite. GitHub ajoute 20 px de padding à droite. `356 + 68 + 340` doit rester ≤ la largeur du README. En dessous, vague horizontale `wave-sm-2`. Pas de vague après Projects.
-- **Cloison et thème GitHub** : écrire `prefers-color-scheme:dark` sans espace. Avec l’espace, GitHub réécrit le `media`, ignore `max-width`, et affiche la vague horizontale même sur desktop.
+- **Cloison et thème GitHub** : une `<picture>` par thème, images `#gh-dark-mode-only` et `#gh-light-mode-only`. Un `max-width` sans thème charge la vague sombre en mode clair. Un `media` composé avec `prefers-color-scheme` est réécrit par GitHub, qui retire alors `max-width`.
 - **Terminal** : l’image zsh mène à `https://www.skills.sh/nbonelli/do-the-git-thing`.
 - **Bordures de tableau** : GitHub les impose en CSS. `border="0"` est retiré.
 
@@ -40,7 +40,7 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 - Générateur hero : `scripts/ascii_portrait.py`
 - Générateur thème : `scripts/build_profile_theme.py`
 - Hero dark : `assets/hero.webp` (640×640, 12 frames)
-- Hero light : `assets/hero-light.webp` (640×640, 12 frames, glyphes assombris)
+- Hero light : `assets/hero-light.webp` (640×640, 12 frames, glyphes colorés et assombris)
 - Badge : `assets/badges/claude-foundations.webp` (108×108, affiché 36)
 
 ## Carte

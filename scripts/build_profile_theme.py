@@ -177,7 +177,7 @@ def render_ascii_band(
                 elif lum < 88:
                     color = tuple(min(255, int(c * 1.16) + 10) for c in color)
             else:
-                color = (0, 10, 24)
+                color = light_glyph_color(pixel)
             draw.text((x * cell_w, y * cell_h), char, font=font, fill=color)
             if theme == "light":
                 draw.text((x * cell_w + 1, y * cell_h), char, font=font, fill=color)
@@ -350,16 +350,31 @@ def optimize_hero(src: Path, dest: Path, size: int, quality: int) -> None:
     print(dest.name, dest.stat().st_size, "frames", len(resized), "size", size)
 
 
+def light_glyph_color(pixel: np.ndarray | tuple[int, ...]) -> tuple[int, int, int]:
+    """Keep the source hue, then darken it so the glyph reads on the light canvas."""
+    arr = np.array(pixel, dtype=np.float32)
+    gray = float(arr.mean())
+    out = gray + (arr - gray) * 1.9
+    out = np.clip(out, 0, 255)
+    lum = float(out.mean())
+    if lum > 68:
+        out *= 68 / lum
+    out = np.clip(out, 0, 96)
+    return tuple(int(c) for c in out)
+
+
 def recolor_light(frame: Image.Image) -> Image.Image:
     arr = np.array(frame.convert("RGB")).astype(np.float32)
     lum = arr.mean(axis=2, keepdims=True)
     dark_bg = np.array(DARK_BG, dtype=np.float32)
     light_bg = np.array(LIGHT_BG, dtype=np.float32)
     is_bg = (lum[..., 0] < 36) | (np.abs(arr - dark_bg).sum(axis=2) < 36)
-    # Invert the dark portrait: bright glyphs become dark ink on the light canvas.
-    ink = np.clip(18 + (255 - lum) * 0.08, 0, 48)
-    out = np.repeat(ink, 3, axis=2)
-    out[..., 2] = np.clip(out[..., 2] + 10, 0, 70)
+    gray = arr.mean(axis=2, keepdims=True)
+    out = gray + (arr - gray) * 1.9
+    out = np.clip(out, 0, 255)
+    glyph_lum = out.mean(axis=2, keepdims=True)
+    out *= np.minimum(1.0, 68 / np.maximum(glyph_lum, 1))
+    out = np.clip(out, 0, 96)
     out[is_bg] = light_bg
     return Image.fromarray(out.astype(np.uint8))
 
@@ -605,13 +620,19 @@ def build_languages_light() -> None:
 
 def main() -> None:
     dark_src = git_blob("assets/hero.webp")
-    light_src = git_blob("assets/hero-light.webp")
     build_logos()
     build_badge()
     build_waves()
     build_typewriters()
     recompress_hero(dark_src, ASSETS / "hero.webp", HERO_SIZE, 4, HERO_Q_DARK)
-    recompress_hero(light_src, ASSETS / "hero-light.webp", HERO_SIZE, 2, HERO_Q_LIGHT, darken=0.62)
+    frames, duration = load_webp_frames(ASSETS / "hero.webp")
+    save_webp(
+        [recolor_light(frame) for frame in frames],
+        ASSETS / "hero-light.webp",
+        duration_ms=duration,
+        quality=HERO_Q_LIGHT,
+    )
+    print("hero-light", (ASSETS / "hero-light.webp").stat().st_size, "frames", len(frames))
     build_cards()
     rewrite_svg_width(ASSETS / "ui" / "stack.svg")
     rewrite_svg_width(ASSETS / "languages.svg")

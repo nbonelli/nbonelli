@@ -4,7 +4,7 @@
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-3.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-4.webp" />
           <img src="./assets/hero.webp" alt="Portrait ASCII animé" width="328" />
         </picture>
       </p>
@@ -33,7 +33,7 @@
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-left-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-3-light.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-4-light.webp" />
           <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="328" />
         </picture>
       </p>
@@ -83,10 +83,12 @@
 </table>
 
 <picture>
-  <source media="(max-width: 1197px)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-v2-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v4-light.webp" />
-  <img src="./assets/waves/wave-v2-dark.webp" alt="" align="left" />
+  <source media="(max-width: 1197px)" srcset="./assets/waves/wave-sm-2-dark.webp#gh-dark-mode-only" />
+  <img src="./assets/waves/wave-v2-dark.webp#gh-dark-mode-only" alt="" align="left" />
+</picture>
+<picture>
+  <source media="(max-width: 1197px)" srcset="./assets/waves/wave-sm-2-4-light.webp#gh-light-mode-only" />
+  <img src="./assets/waves/wave-v5-light.webp#gh-light-mode-only" alt="" align="left" />
 </picture>
 
 <table align="left" width="340" border="0" cellspacing="0" cellpadding="0">
@@ -114,7 +116,7 @@
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-left-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-3-light.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-4-light.webp" />
           <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="312" />
         </picture>
       </p>
