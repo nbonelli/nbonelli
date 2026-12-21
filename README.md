@@ -89,6 +89,7 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v-light.webp" />
   <img src="./assets/waves/wave-v-dark.webp" alt="" align="left" />
 </picture>
+<br />
 
 <table align="left" width="340" border="0" cellspacing="0" cellpadding="0">
   <tr>
