@@ -1,4 +1,4 @@
-<table align="left" width="360">
+<table align="left" width="360" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td valign="top">
       <p>
@@ -82,30 +82,29 @@
   </tr>
 </table>
 
-<p>
-  <picture>
-    <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-    <source media="(max-width: 1199px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-v-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v-light.webp" />
-    <img src="./assets/waves/wave-v-dark.webp" alt="" align="left" />
-  </picture>
-</p>
+<picture>
+  <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
+  <source media="(max-width: 1199px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-v-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v-light.webp" />
+  <img src="./assets/waves/wave-v-dark.webp" alt="" align="left" />
+</picture>
 
-<table align="left" width="340">
+<table align="left" width="340" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td valign="top">
       <h2>Stack</h2>
       <p><img src="./assets/ui/stack.svg" alt="TypeScript, React, Node.js, NestJS, Next.js" width="312" height="19" /></p>
       <p>I build software with agents.<br />Skill: <a href="https://github.com/nbonelli/do-the-git-thing">do-the-git-thing</a>.</p>
       <p>
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/ui/terminal.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/ui/terminal-light.webp" />
-          <img src="./assets/ui/terminal.webp" alt="npx skills add nbonelli/do-the-git-thing" width="312" height="60" />
-        </picture>
+        <a href="https://www.skills.sh/nbonelli/do-the-git-thing">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/ui/terminal.webp" />
+            <source media="(prefers-color-scheme: light)" srcset="./assets/ui/terminal-light.webp" />
+            <img src="./assets/ui/terminal.webp" alt="npx skills add nbonelli/do-the-git-thing" width="312" height="60" />
+          </picture>
+        </a>
       </p>
-      <p>Listed on <a href="https://www.skills.sh/nbonelli/do-the-git-thing">skills.sh</a>.</p>
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.svg" />
@@ -195,13 +194,3 @@
 </table>
 
 <br clear="all" />
-
-<p>
-  <picture>
-    <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-dark.webp" />
-    <source media="(max-width: 720px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-light.webp" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-wide-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-wide-light.webp" />
-    <img src="./assets/waves/wave-sm-3-wide-dark.webp" alt="" width="100%" />
-  </picture>
-</p>
