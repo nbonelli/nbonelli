@@ -326,7 +326,7 @@ def build_divider(rgb: np.ndarray | None = None, mask: np.ndarray | None = None)
         rgb = np.array(source)
         mask = portrait.water_mask(rgb)
     for theme in ("dark", "light"):
-        dest = WAVES / f"wave-v-{theme}.webp"
+        dest = WAVES / f"wave-v2-{theme}.webp"
         frames = render_divider(theme, rgb, mask)
         save_webp(frames, dest, duration_ms=WAVE_MS, quality=DIVIDER_QUALITY)
         print(dest.name, dest.stat().st_size, frames[0].size)

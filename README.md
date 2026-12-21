@@ -85,9 +85,9 @@
 <picture>
   <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
   <source media="(max-width: 1199px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-v-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v-light.webp" />
-  <img src="./assets/waves/wave-v-dark.webp" alt="" align="left" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-v2-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v2-light.webp" />
+  <img src="./assets/waves/wave-v2-dark.webp" alt="" align="left" />
 </picture>
 
 <table align="left" width="340" border="0" cellspacing="0" cellpadding="0">
