@@ -35,20 +35,24 @@ WAVE_FRAMES = 8
 WAVE_MS = 120
 WAVE_QUALITY = 32
 DIVIDER_QUALITY = 30
-HERO_SIZE = 560
-HERO_Q_DARK = 34
-HERO_Q_LIGHT = 32
-SMALL_ROWS = 6
+HERO_SIZE = 640
+HERO_FRAMES = 12
+HERO_Q_DARK = 52
+HERO_Q_LIGHT = 48
+SMALL_ROWS = 4
 DIVIDER_COLS = 8
 DIVIDER_ROWS = 160
-CARD_W = 188
-CARD_H = 76
+CARD_W = 640
+CARD_H = 112
+LEFT_W = 360
+RIGHT_W = 340
 # Each section separator samples a different strip of the PP top water.
 SECTION_WAVES = (
     ("wave-sm-left", 400, (0, 0, 700, 62), 0.00, False),
-    ("wave-sm-2", 720, (300, 0, 1024, 64), 0.23, False),
+    ("wave-sm-2", 400, (300, 0, 1024, 64), 0.23, False),
     ("wave-sm-1", 720, (0, 0, 1024, 58), 0.47, False),
-    ("wave-sm-3", 720, (0, 2, 1024, 66), 0.71, True),
+    ("wave-sm-3", 400, (0, 2, 1024, 66), 0.71, True),
+    ("wave-sm-3-wide", 720, (0, 2, 1024, 66), 0.71, True),
 )
 TYPE_PHRASES = ("Software Engineer", "Theodo Fintech", "I build with agents")
 TERM_CMD = "npx skills add nbonelli/do-the-git-thing"
@@ -337,6 +341,40 @@ def optimize_hero(src: Path, dest: Path, size: int, quality: int) -> None:
     print(dest.name, dest.stat().st_size, "frames", len(resized), "size", size)
 
 
+def recolor_light(frame: Image.Image) -> Image.Image:
+    arr = np.array(frame.convert("RGB")).astype(np.float32)
+    lum = arr.mean(axis=2, keepdims=True)
+    dark_bg = np.array(DARK_BG, dtype=np.float32)
+    light_bg = np.array(LIGHT_BG, dtype=np.float32)
+    is_bg = lum[..., 0] < 28
+    out = np.where(lum < 235, np.clip(arr * 0.48, 0, 255), arr)
+    out[is_bg] = light_bg
+    # Keep water readable on the light canvas.
+    near_bg = np.abs(arr - dark_bg).sum(axis=2) < 36
+    out[near_bg] = light_bg
+    return Image.fromarray(out.astype(np.uint8))
+
+
+def export_heroes(src: Path) -> None:
+    im = Image.open(src)
+    total = im.n_frames
+    step = max(1, round(total / HERO_FRAMES))
+    dark_frames = []
+    light_frames = []
+    for i in range(0, total, step):
+        im.seek(i)
+        frame = im.convert("RGB").resize((HERO_SIZE, HERO_SIZE), Image.Resampling.LANCZOS)
+        dark_frames.append(frame)
+        light_frames.append(recolor_light(frame))
+        if len(dark_frames) >= HERO_FRAMES:
+            break
+    duration = max(1, int(round(1000 / portrait.FPS * step)))
+    save_webp(dark_frames, ASSETS / "hero.webp", duration_ms=duration, quality=HERO_Q_DARK)
+    save_webp(light_frames, ASSETS / "hero-light.webp", duration_ms=duration, quality=HERO_Q_LIGHT)
+    print("hero", (ASSETS / "hero.webp").stat().st_size, "frames", len(dark_frames), "ms", duration)
+    print("hero-light", (ASSETS / "hero-light.webp").stat().st_size, "frames", len(light_frames))
+
+
 def recompress_hero(
     src_bytes: bytes,
     dest: Path,
@@ -387,22 +425,22 @@ def card(path: Path, title: str, body: str, theme: str, thumb: Image.Image | Non
     im = Image.new("RGB", (w, h), bg)
     draw = ImageDraw.Draw(im)
     draw.rounded_rectangle((0, 0, w - 1, h - 1), radius=10, outline=border, width=2)
-    font_title = ImageFont.truetype(FONT_BOLD, 13)
-    font_body = ImageFont.truetype(FONT_REG, 11)
-    text_x = 14
+    font_title = ImageFont.truetype(FONT_BOLD, 18)
+    font_body = ImageFont.truetype(FONT_REG, 13)
+    text_x = 16
     if thumb is not None:
         t = thumb.convert("RGB")
-        t.thumbnail((44, 44), Image.Resampling.LANCZOS)
-        im.paste(t, (8, (h - t.height) // 2))
-        text_x = 58
+        t.thumbnail((118, 88), Image.Resampling.LANCZOS)
+        im.paste(t, (12, (h - t.height) // 2))
+        text_x = 142
     else:
-        draw.rectangle((0, 0, 4, h), fill=accent)
-        text_x = 14
-    draw.text((text_x, 16), title, font=font_title, fill=title_c)
-    yy = 36
-    for line in wrap(draw, body, font_body, w - text_x - 10):
+        draw.rectangle((0, 0, 5, h), fill=accent)
+        text_x = 18
+    draw.text((text_x, 32), title, font=font_title, fill=title_c)
+    yy = 58
+    for line in wrap(draw, body, font_body, w - text_x - 16):
         draw.text((text_x, yy), line, font=font_body, fill=body_c)
-        yy += 14
+        yy += 16
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path)
 

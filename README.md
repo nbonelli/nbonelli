@@ -1,18 +1,18 @@
-<table align="left" width="248">
+<table align="left" width="356">
   <tr>
     <td valign="top">
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.webp" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.webp" />
-          <img src="./assets/hero.webp" alt="Portrait ASCII animé" width="248" height="248" />
+          <img src="./assets/hero.webp" alt="Portrait ASCII animé" width="100%" />
         </picture>
       </p>
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/ui/typing.webp" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/ui/typing-light.webp" />
-          <img src="./assets/ui/typing.webp" alt="Software Engineer, Theodo Fintech, builds with agents" width="248" height="32" />
+          <img src="./assets/ui/typing.webp" alt="Software Engineer, Theodo Fintech, builds with agents" width="100%" />
         </picture>
       </p>
       <p>
@@ -34,7 +34,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-left-dark.webp" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-left-light.webp" />
-          <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="248" height="37" />
+          <img src="./assets/waves/wave-sm-left-dark.webp" alt="" width="100%" />
         </picture>
       </p>
       <h2>Missions</h2>
@@ -84,25 +84,25 @@
 
 <p>
   <picture>
-    <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
-    <source media="(max-width: 720px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
+    <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-2-dark.webp" />
+    <source media="(max-width: 1279px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-2-light.webp" />
     <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-v-dark.webp" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-v-light.webp" />
     <img src="./assets/waves/wave-v-dark.webp" alt="" align="left" />
   </picture>
 </p>
 
-<table align="left" width="188">
+<table align="left" width="356">
   <tr>
     <td valign="top">
       <h2>Stack</h2>
-      <p><img src="./assets/ui/stack.svg" alt="TypeScript, React, Node.js, NestJS, Next.js" width="188" height="12" /></p>
+      <p><img src="./assets/ui/stack.svg" alt="TypeScript, React, Node.js, NestJS, Next.js" width="100%" /></p>
       <p>I build software with agents.<br />Skill: <a href="https://github.com/nbonelli/do-the-git-thing">do-the-git-thing</a>.</p>
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/ui/terminal.webp" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/ui/terminal-light.webp" />
-          <img src="./assets/ui/terminal.webp" alt="npx skills add nbonelli/do-the-git-thing" width="188" height="36" />
+          <img src="./assets/ui/terminal.webp" alt="npx skills add nbonelli/do-the-git-thing" width="100%" />
         </picture>
       </p>
       <p>Listed on <a href="https://www.skills.sh/nbonelli/do-the-git-thing">skills.sh</a>.</p>
@@ -110,7 +110,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
-          <img src="./assets/languages.svg" alt="Languages excluding forks" width="188" height="79" />
+          <img src="./assets/languages.svg" alt="Languages excluding forks" width="100%" />
         </picture>
       </p>
       <h2>Projects</h2>
@@ -119,7 +119,7 @@
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/do-the-git-thing.png" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/do-the-git-thing.png" />
-            <img src="./assets/projects/do-the-git-thing.png" alt="do-the-git-thing" width="188" height="76" loading="lazy" />
+            <img src="./assets/projects/do-the-git-thing.png" alt="do-the-git-thing" width="100%" loading="lazy" />
           </picture>
         </a>
       </p>
@@ -128,7 +128,7 @@
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/ou-va-mon-argent.png" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/ou-va-mon-argent.png" />
-            <img src="./assets/projects/ou-va-mon-argent.png" alt="Où va mon argent" width="188" height="76" loading="lazy" />
+            <img src="./assets/projects/ou-va-mon-argent.png" alt="Où va mon argent" width="100%" loading="lazy" />
           </picture>
         </a>
       </p>
@@ -137,7 +137,7 @@
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/youtube-reel-to-obsidian.png" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/youtube-reel-to-obsidian.png" />
-            <img src="./assets/projects/youtube-reel-to-obsidian.png" alt="youtube-reel-to-obsidian" width="188" height="76" loading="lazy" />
+            <img src="./assets/projects/youtube-reel-to-obsidian.png" alt="youtube-reel-to-obsidian" width="100%" loading="lazy" />
           </picture>
         </a>
       </p>
@@ -145,49 +145,49 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/geoprice.png" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/geoprice.png" />
-          <img src="./assets/projects/geoprice.png" alt="GeoPrice" width="188" height="76" loading="lazy" />
+          <img src="./assets/projects/geoprice.png" alt="GeoPrice" width="100%" loading="lazy" />
         </picture>
       </p>
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/openinsiderbot.png" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/openinsiderbot.png" />
-          <img src="./assets/projects/openinsiderbot.png" alt="openInsiderBot" width="188" height="76" loading="lazy" />
+          <img src="./assets/projects/openinsiderbot.png" alt="openInsiderBot" width="100%" loading="lazy" />
         </picture>
       </p>
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/pont.png" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/pont.png" />
-          <img src="./assets/projects/pont.png" alt="Pont" width="188" height="76" loading="lazy" />
+          <img src="./assets/projects/pont.png" alt="Pont" width="100%" loading="lazy" />
         </picture>
       </p>
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/longinus.png" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/longinus.png" />
-          <img src="./assets/projects/longinus.png" alt="Longinus / Bonelli" width="188" height="76" loading="lazy" />
+          <img src="./assets/projects/longinus.png" alt="Longinus / Bonelli" width="100%" loading="lazy" />
         </picture>
       </p>
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/studio-video.png" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/studio-video.png" />
-          <img src="./assets/projects/studio-video.png" alt="Studio vidéo" width="188" height="76" loading="lazy" />
+          <img src="./assets/projects/studio-video.png" alt="Studio vidéo" width="100%" loading="lazy" />
         </picture>
       </p>
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/gylt-harvest.png" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/gylt-harvest.png" />
-          <img src="./assets/projects/gylt-harvest.png" alt="GYLT disk harvest" width="188" height="76" loading="lazy" />
+          <img src="./assets/projects/gylt-harvest.png" alt="GYLT disk harvest" width="100%" loading="lazy" />
         </picture>
       </p>
       <p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/gylt-ke.png" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/light/gylt-ke.png" />
-          <img src="./assets/projects/gylt-ke.png" alt="GYLT knowledge engine" width="188" height="76" loading="lazy" />
+          <img src="./assets/projects/gylt-ke.png" alt="GYLT knowledge engine" width="100%" loading="lazy" />
         </picture>
       </p>
     </td>
@@ -198,8 +198,10 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-light.webp" />
-    <img src="./assets/waves/wave-sm-3-dark.webp" alt="" width="720" height="60" />
+    <source media="(max-width: 720px) and (prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-dark.webp" />
+    <source media="(max-width: 720px) and (prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-light.webp" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/waves/wave-sm-3-wide-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/waves/wave-sm-3-wide-light.webp" />
+    <img src="./assets/waves/wave-sm-3-wide-dark.webp" alt="" width="100%" />
   </picture>
 </p>
