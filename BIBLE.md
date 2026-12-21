@@ -2,7 +2,7 @@
 
 ## But
 
-Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la PP, séparateurs en vagues ASCII, thème clair et sombre. Le lien do-the-git-thing reste. Sur desktop large, la PP, le rôle et les missions sont à gauche ; stack, terminal, langues et projets à droite. Sous 1280 px, tout s’empile à la même largeur.
+Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la PP, séparateurs en vagues SVG, thème clair et sombre. Le portrait garde le fond sombre dans les deux thèmes. Le lien do-the-git-thing reste. Sur desktop large, la PP, le rôle et les missions sont à gauche ; stack, terminal, langues et projets à droite. Sous 1280 px, tout s’empile à la même largeur.
 
 ## Boucle
 
@@ -17,9 +17,9 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 - **Mobile** : GitHub applique `max-width: 100%` aux tableaux et aux images, donc les blocs se réduisent ensemble. Les images à largeur fixe n’ont pas de `height`, sinon GitHub garde la hauteur et étire le dessin.
 - **Desktop 2 colonnes** : à partir de 1198 px, `356 + 68 + 340` tient dans le README. La cloison verticale commence à 1198 px.
 - **Bordures** : uniquement celles des tableaux GitHub. Les deux blocs ont la même largeur quand ils s’empilent.
-- **Vague de section** : hauteur 40 px (`SMALL_ROWS = 4`). `wave-sm-2` a 16 px de fond en bas pour équilibrer la marge GitHub.
-- **Cloison** : verticale à partir de 1198 px, 8 colonnes ASCII, hauteur calée sur la colonne droite. GitHub ajoute 20 px de padding à droite. `356 + 68 + 340` doit rester ≤ la largeur du README. En dessous, vague horizontale `wave-sm-2`. Pas de vague après Projects.
-- **Cloison et thème GitHub** : GitHub ne réécrit que `prefers-color-scheme: light` et `prefers-color-scheme: dark` avec l’espace. Les sources étroites s’écrivent sans espace, sinon GitHub retire `max-width`. Un `max-width` sans thème charge la vague sombre en mode clair. Les fragments `#gh-*-mode-only` ne masquent pas une image placée dans `<picture>`.
+- **Vague de section** : SVG `assets/ui/wave.svg` et `wave-light.svg`.
+- **Cloison** : SVG vertical `wave-v.svg` / `wave-v-light.svg` à partir de 1198 px, largeur 48 px. GitHub ajoute 20 px de padding à droite. `356 + 68 + 340` doit rester ≤ la largeur du README. En dessous, vague SVG horizontale. Pas de vague après Projects.
+- **Cloison et thème GitHub** : GitHub ne réécrit que `prefers-color-scheme: light` et `prefers-color-scheme: dark` avec l’espace. Les sources étroites s’écrivent sans espace, sinon GitHub retire `max-width`.
 - **Terminal** : l’image zsh mène à `https://www.skills.sh/nbonelli/do-the-git-thing`.
 - **Bordures de tableau** : GitHub les impose en CSS. `border="0"` est retiré.
 
@@ -30,7 +30,7 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 - **Clin d'œil** : les paupières ferment l'œil visible. Le sourcil (y ≤ 239) ne bouge pas.
 - **Rotation du V** : rotation rigide autour du poignet. Les doigts gardent leur volume. Le masque prend la peau, la montre et un liseré fin, pas l'eau entre les doigts ni le costume.
 - **ASCII couleur** : chaque cellule a un glyphe, rampe sans espace, Menlo.
-- **Vague** : séparateur ASCII animé tiré de l’eau de la PP, même rampe et même warp que le hero. Versions dark et light.
+- **Vague** : séparateur SVG animé, horizontal dans les colonnes, vertical entre les colonnes. Versions dark et light.
 - **Missions** : une ligne par client, logo + nom + période.
 - **Frappe** : `typing.webp` et `terminal.webp` écrivent caractère par caractère. Une seule phrase est visible à la fois.
 
@@ -40,7 +40,7 @@ Profil GitHub ultra-custom sur `nbonelli/nbonelli` : portrait ASCII animé de la
 - Générateur hero : `scripts/ascii_portrait.py`
 - Générateur thème : `scripts/build_profile_theme.py`
 - Hero dark : `assets/hero.webp` (640×640, 12 frames)
-- Hero light : `assets/hero-light.webp` (640×640, 12 frames, glyphes colorés, WebP sans perte pour garder la teinte)
+- Hero : `assets/hero.webp` (640×640, 12 frames), fond sombre aussi en thème clair
 - Badge : `assets/badges/claude-foundations.webp` (108×108, affiché 36)
 
 ## Carte
